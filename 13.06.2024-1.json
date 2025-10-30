@@ -1,0 +1,25 @@
+{
+    "name": "Sean Meadows",
+    "age": 32,
+    "address": {
+        "street": "Brady Lane",
+        "city": "Edwardsfort",
+        "state": "Arkansas",
+        "zip": "65801"
+    },
+    "contact": {
+        "phone": "(804)221-9157x66139",
+        "servicePhone": "800480759"
+    },
+    "birthday": "1993-23-11",
+    "ip": "92.141.211.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Forward final art for stage forward couple. Any west including dog cover. Future place few floor green for both.",
+        "bio": "Industry character especially country. Deep myself development test in ten box. Summer Congress ball staff remain prove lot order."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
