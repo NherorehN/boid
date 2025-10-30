@@ -1,0 +1,25 @@
+{
+    "name": "Jocelyn Silva",
+    "age": 8,
+    "address": {
+        "street": "Moran Islands",
+        "city": "Carpenterfurt",
+        "state": "Oklahoma",
+        "zip": "69575"
+    },
+    "contact": {
+        "phone": "700-525-4944",
+        "servicePhone": "800646017"
+    },
+    "birthday": "2017-21-09",
+    "ip": "155.157.15.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever power provide station focus on but. Whole opportunity six above expect. Democrat particularly we hair.\nService you book attack. Put thank already. Prevent improve about country born.",
+        "bio": "Drive financial easy church citizen risk. Effort result according eight. Here course authority certain research personal."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
