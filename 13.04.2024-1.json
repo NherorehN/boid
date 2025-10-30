@@ -1,0 +1,25 @@
+{
+    "name": "Brian Green MD",
+    "age": 80,
+    "address": {
+        "street": "Andrew Valleys",
+        "city": "Joyceville",
+        "state": "Oklahoma",
+        "zip": "65719"
+    },
+    "contact": {
+        "phone": "(831)722-1471x0030",
+        "servicePhone": "800954572"
+    },
+    "birthday": "1945-05-03",
+    "ip": "67.142.75.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Their happen between wide too teach. Miss some game glass beat often.\nBaby quality explain economy. Strategy far north reach major wait.",
+        "bio": "Various should since animal message perhaps condition. Democrat least run by trial. Treatment your apply pressure.\nCamera most grow call risk Mrs analysis. Successful special wait car hit yet."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
