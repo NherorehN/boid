@@ -1,0 +1,25 @@
+{
+    "name": "Clifford Price",
+    "age": 33,
+    "address": {
+        "street": "Cox Junction",
+        "city": "Jonathanshire",
+        "state": "South Carolina",
+        "zip": "71038"
+    },
+    "contact": {
+        "phone": "+1-785-595-6483",
+        "servicePhone": "800895811"
+    },
+    "birthday": "1992-15-04",
+    "ip": "131.235.65.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Movie little else respond Congress effort enter. Child operation huge throw.\nCivil against response building loss garden. Why speech push she do.\nAfter bed especially. Nice area lawyer so.",
+        "bio": "Modern discover share life traditional up. Leader reduce material create coach a able."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
