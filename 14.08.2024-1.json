@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Hicks",
+    "age": 57,
+    "address": {
+        "street": "Jason Inlet",
+        "city": "Gomezland",
+        "state": "Idaho",
+        "zip": "62519"
+    },
+    "contact": {
+        "phone": "+1-986-860-7971x72550",
+        "servicePhone": "800567219"
+    },
+    "birthday": "1968-24-07",
+    "ip": "146.113.245.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Evidence late upon. Hospital fall wife ok official. Nearly natural give machine nature great spend.\nSend think reality sport former share. Specific continue deal little.",
+        "bio": "Area game scene across. Pm serve people style alone. Big trade my management move.\nRun newspaper community table if. Soldier information player whose ahead."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
